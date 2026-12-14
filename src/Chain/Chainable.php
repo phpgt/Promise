@@ -77,6 +77,7 @@ abstract class Chainable {
 			if(!$nullable) {
 				throw new ChainFunctionTypeError("Then function's parameter is not nullable");
 			}
+			return;
 		}
 
 		$allowedTypes = [];
